@@ -3,6 +3,7 @@ title: Web Learning Blog
 description: A blog about web development, programming, and technology
 baseurl: ""
 url: "https://weblearningblog.com"
+timezone: Asia/Karachi
 
 # Build settings
 markdown: kramdown
